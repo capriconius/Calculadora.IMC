@@ -1,0 +1,44 @@
+.resultadoContainer {
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    color: #fff;
+    transition: background-color 0.5s ease;
+}
+
+.titulo {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.imcValor {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.classificacao {
+    font-size: 1.2rem;
+}
+
+
+/*cores de fundo com base na classificacao*/
+.abaixo {
+    background-color: #ffc107;
+}
+
+.normal {
+    background-color: #28a745
+}
+
+.sobrepeso {
+    background-color: #fd7e14;
+}
+
+.obesidade {
+    background-color: #dc3545
+}
+
+
+.obsidadeGrave {
+    background-color: #6f42c1;
+}
